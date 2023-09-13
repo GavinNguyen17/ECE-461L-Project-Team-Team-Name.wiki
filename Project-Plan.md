@@ -3,7 +3,7 @@ Gavin Nguyen,
 Caleb Domingue,
 David Johns,
 Leon Shaji,
-Elizbeth Kroger
+Elizabeth Kroger
 
 Meeting Times:
 - Sunday - 1:00 - 4:00 Discord
