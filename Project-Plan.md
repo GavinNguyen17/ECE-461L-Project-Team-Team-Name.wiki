@@ -16,8 +16,6 @@ Resources:
 - Jira
 - GitHub
 - Visual Studio
-- Python
-- React
 - iMessage
 - MERN
 
