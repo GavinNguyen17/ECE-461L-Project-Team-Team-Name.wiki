@@ -10,12 +10,11 @@ Meeting Times As Needed:
 - Tuesday - 7:00 - 9:00 Discord
 - Thursday - 6:30-9:30 Room EER 0.818
 
-Resources:
+Collaboration Tools:
 
 - Discord
 - Jira
 - GitHub
-- Visual Studio
 - iMessage
 - MERN
 
